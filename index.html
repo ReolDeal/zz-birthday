@@ -37,7 +37,7 @@
   }
 
   /* top bar */
-  .topbar { position: fixed; top: 0; left: 0; right: 0; height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 22px; z-index: 20; background: linear-gradient(180deg, rgba(34,15,20,.85), rgba(34,15,20,0)); }
+  .topbar { position:z-index: 20;
   .topbar .brand { font-style: italic; font-size: 20px; color: var(--gold-soft); letter-spacing: .04em; }
   #progress { position: absolute; left: 0; bottom: 0; height: 2px; background: linear-gradient(90deg, var(--gold), var(--pink)); width: 0; }
   #music-btn { background: rgba(34,15,20,.7); color: var(--gold-soft); border: 1px solid var(--gold); border-radius: 999px; padding: 8px 16px; font: inherit; font-size: 15px; letter-spacing: .06em; cursor: pointer; box-shadow: 0 0 18px rgba(217,174,67,.25); }
@@ -280,7 +280,7 @@ footer{padding:85px 24px 110px}footer p{font-size:clamp(23px,3vw,32px);color:#ff
   </div>
   <div class="arch-wrap">
     <div class="arch-outer"></div>
-    <div class="arch"><img src="a' + String(i + 1)" alt=""></div>
+   <div class="arch"><img src="photos/a61.jpg" alt="Birthday photo"></div>
     <div class="badge" aria-hidden="true">
       <svg viewBox="0 0 120 120">
         <defs><path id="ring" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
