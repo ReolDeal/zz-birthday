@@ -284,8 +284,23 @@ footer{padding:85px 24px 110px}footer p{font-size:clamp(23px,3vw,32px);color:#ff
   <button id="welcome-music" type="button">♫ Play our song</button>
 </div>
 <style>
-.welcome{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 35%,rgba(115,45,70,.55),transparent 45%),rgba(20,7,14,.97);transition:opacity .8s ease,visibility .8s ease}
+.welcome {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: radial-gradient(circle at 50% 35%, rgba(115,45,70,.55), transparent 45%), rgba(20,7,14,.97);
+  transition: opacity .8s ease, visibility .8s ease;
 }
+
+.welcome.closed {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
 #welcome-music {
   display: block;
   margin: 0 auto;
